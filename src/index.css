@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --accent: #2f7bff;
+  }
+
+  body {
+    background-color: #0c0e16;
+    color: #f4f6ff;
+    font-family: 'Figtree', sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+.font-display {
+  font-family: 'Unbounded', sans-serif;
+}
+
+.font-body {
+  font-family: 'Figtree', sans-serif;
+}

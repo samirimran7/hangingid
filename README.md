@@ -1,11 +1,36 @@
-<div align="center">
+# Hanging ID Card Profile
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Interactive personal profile page featuring a physics-driven hanging ID card lanyard, spotlight hover/drag portrait reveal, and responsive social links.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- React 19 + TypeScript
+- Vite 8
+- Tailwind CSS v4
+- Lucide Icons
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Project Structure
 
-</div>
+- `src/App.tsx` — Main responsive layout, customize drawer, and profile state
+- `src/components/HangingIdCard.tsx` — Verlet rope physics lanyard and draggable ID card
+- `src/components/SpotlightPhoto.tsx` — Radial spotlight portrait reveal
+- `src/components/SocialLinks.tsx` — Social platform tiles with hover/touch glow and Web Audio sound effect
+- `src/utils/fixedHtml.ts` — Standalone single-file HTML exporter
+- `public/assets/aistudio/` — Static images and audio assets
+- `netlify.toml` & `public/_redirects` — Netlify build, SPA routing, and header configuration
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build & Type Check
+
+```bash
+npm run lint
+npm run build
+```
+
+The production bundle is output to `dist/`.
